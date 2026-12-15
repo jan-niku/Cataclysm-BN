@@ -3922,7 +3922,6 @@ std::string options_manager::show( bool ingame, const bool world_options_only,
                     const std::string opt_val = string_input_popup()
                                                 .title( current_opt.getMenuText() )
                                                 .width( 10 )
-                                                .text( old_opt_val )
                                                 .only_digits( is_int )
                                                 .query_string();
                     if( !opt_val.empty() && opt_val != old_opt_val ) {
